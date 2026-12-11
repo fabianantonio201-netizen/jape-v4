@@ -26,10 +26,11 @@ jobs:
           gradle-version: '9.2.1'
 
       - name: Build JAR
+        working-directory: VapeStyleFabric-1.21.11
         run: gradle build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: VapeStyle-Fabric-JAR
-          path: build/libs/*.jar
+          path: VapeStyleFabric-1.21.11/build/libs/*.jar
