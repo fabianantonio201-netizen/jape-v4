@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "vapestyle",
+  "version": "${version}",
+  "name": "VapeStyle",
+  "description": "A configurable client-side utility GUI for Minecraft.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.maker.vapestyle.VapeStyleClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
